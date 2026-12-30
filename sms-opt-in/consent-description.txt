@@ -1,0 +1,8 @@
+Customers opt in on the Beauty Bliss booking details screen. They enter their mobile number, actively select a separate optional SMS consent checkbox that is unchecked by default, and click "Confirm booking." Customers can book without selecting it.
+
+The checkbox identifies Beauty Bliss appointment texts, variable message frequency, possible message and data rates, and instructions to reply STOP to opt out or HELP for help. The confirmation page acknowledges the choice. The app records the consent wording and timestamp. Online booking is in prelaunch. The public preview and screenshots use sample data and show the form and confirmation.
+
+Opt-in flow and screenshots: https://sagarsumant.github.io/docs/sms-opt-in/
+Booking form screenshot: https://sagarsumant.github.io/docs/assets/01-consent-unchecked.jpg
+Privacy Policy: https://sagarsumant.github.io/docs/privacy/
+SMS Terms and Conditions: https://sagarsumant.github.io/docs/messaging-terms/
